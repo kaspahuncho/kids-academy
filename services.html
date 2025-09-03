@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kids Academy</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="./font/bootstrap-icons.css">
+</head>
+<body>
+    <nav class="email">
+    <p>Follow us:</p>
+    <li class="bi-facebook"></li>
+    <li class="bi-twitter"></li>
+    <li class="bi-instagram"></li>
+  </nav>
+
+  <!-- Main Nav -->
+  <nav class="main-nav">
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+    <ul id="nav-menu">
+      <li><a href="">HOME</a></li>
+      <li><a href="">RESULT</a></li>
+      <li><a href="">SERVICES</a></li>
+      <li><a href="#">CONTACT US</a></li>
+      <li><a href="#">REGISTRATION</a></li>
+      <li><a href="#">CBT TEST</a></li>
+       <li><a href="#">CALCULATOR</a></li>
+        <li><a href="#">SCHOOL CHAT</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Little Friend Academy</h1>
+    <p>Empowering children through quality education and interactive learning.</p>
+  </section>
+
+  <!-- CTA Buttons -->
+  <section class="bot">
+    <div class="container">
+      <li><button>PAYMENT PORTAL</button></li>
+      <li><button>APPLY NOW</button></li>
+      <li><button>CBT EXAMINATION</button></li>
+    </div>
+  </section>
+
+  <!-- Announcement -->
+  <section class="next">
+    <div class="boxer">
+      <p>New and returning student enrollment is now open!</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>Kids Academy is dedicated to nurturing the minds of young learners with engaging curriculum, expert instructors, and a safe, supportive environment.</p>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Pre-school Programs</h3>
+        <p>Interactive programs designed for children ages 3-5 to develop basic learning skills.</p>
+      </div>
+      <div class="card">
+        <h3>Online Learning</h3>
+        <p>Access our library of online lessons, quizzes, and games from any device.</p>
+      </div>
+      <div class="card">
+        <h3>CBT Test Practice</h3>
+        <p>Prepare students with mock Computer Based Tests tailored to their level.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="contact">
+    <h2>Contact Us</h2>
+    <form>
+      <input type="text" placeholder="Full Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('nav-menu').classList.toggle('show');
+    }
+  </script>
+
+
+
+
+</body>
+</html>
